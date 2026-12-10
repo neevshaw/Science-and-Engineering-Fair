@@ -1,27 +1,19 @@
-# Science and Engineering Fair
+# A Comprehensive, Cost-effective, Customizable Device to Help People With ALS Communicate
 
-An Arduino-based assistive device for people who have difficulty speaking. Using a 16-key keypad and a small LCD, the user can show common phrases to people nearby, text a caregiver for help over a GSM cellular module, sound a buzzer to get attention, and set an alarm.
+Built for the Science and Engineering Fair of Houston (SEFH) in 2023 and won First Place in Biomedical Engineering.
 
-## Hardware
+## Background
 
-| Component | Connection |
-| --- | --- |
-| Arduino Mega 2560 | - |
-| 4x4 membrane keypad | rows on pins 39, 37, 35, 33; columns on pins 31, 29, 27, 25 |
-| 16x2 character LCD (HD44780) | RS 43, E 45, D4-D7 on 47, 49, 51, 53 |
-| Real-time clock (DS1307/DS3231, I2C address `0x68`) | SDA/SCL |
-| GSM module (e.g. SIM900) | serial on pins 2/3, power key on pin 8 |
-| Piezo buzzer | pin 23 |
+People living with ALS (PALS) maintain cognitive function but lose the ability to speak, write, type, and gesture. Many current assistive devices to help PALS communicate are either expensive, complicated, bulky, or non-adaptable.
 
-## Controls
+## Device
 
-| Key | Action |
-| --- | --- |
-| **A** | Pick a preset text message ("I need help", "I fell down", ...). Press **A** to cycle, **#** to send, **\*** to cancel. Requires a saved phone number. |
-| **B** | Enter the caregiver's 10-digit phone number. **\*** deletes a digit (or cancels when empty), **#** saves. |
-| **C** | Cycle through phrases shown on the LCD ("Yes", "No", "I am hungry", ...). |
-| **D** | Toggle the buzzer on/off to get someone's attention. |
-| **#** | Show the date and time. Press **#** again from the clock screen to set an alarm (HH:MM:SS, **A** toggles AM/PM, **#** saves). |
-| **\*** | Silence a ringing alarm, or clear the saved alarm. |
+- An Arduino Mega 2560 connected to an LCD screen, a real time clock, a piezoelectric buzzer, a membrane switch keypad, and a SIM5320A 3G shield for texting, coded in C++ in the Arduino IDE.
+- It can display common phrases used in daily living activities, run a yes/no/maybe system, text loved ones, buzz to call for help at home, set alarms for medications, and show the date and time.
+- The outer case and lid were designed and 3D-printed over 4 prototypes.
 
-A small icon in the bottom-right corner of the clock screen shows when an alarm is set.
+## Results
+
+- The device costs about $45, or about $107 with the texting feature, which is much cheaper than many existing assistive devices.
+- The device weighs about 350 grams.
+- Caregivers can change the phrases and messages to fit each patient's needs.
